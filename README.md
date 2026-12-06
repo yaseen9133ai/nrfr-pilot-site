@@ -5,7 +5,7 @@
 A static web page that explains a palm oil pilot to a non-technical audience: what it built from public data, how every value can be traced back to its source, and what did not work. The page presents what the pilot produced; it adds no data or analysis.
 
 - **The page** is `site/index.html` with `site/assets/`. Only `site/` is published.
-- **Live:** https://nrfr-pilot.vercel.app/ (Vercel publishes `site/` on every push to `main`).
+- **Live:** https://quantyas.org/research/nrfr-pilot.
 - **Every number on the page** is inserted by a script from the pilot's own files and carries a source tag: the pilot file, the row, the column and the raw value. The page's appendix, "Where the numbers come from", lists every number with its tag.
 - **It works offline:** no scripts, web fonts, analytics or other requests to other sites.
 
