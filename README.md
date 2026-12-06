@@ -1,5 +1,7 @@
 # NRFR palm oil pilot
 
+**Moved:** the page now lives at https://quantyas.org/research/nrfr-pilot (a copy of `site/` at commit `9b74e30`); https://nrfr-pilot.vercel.app/ redirects there (`site/vercel.json`).
+
 A static web page that explains a palm oil pilot to a non-technical audience: what it built from public data, how every value can be traced back to its source, and what did not work. The page presents what the pilot produced; it adds no data or analysis.
 
 - **The page** is `site/index.html` with `site/assets/`. Only `site/` is published.
